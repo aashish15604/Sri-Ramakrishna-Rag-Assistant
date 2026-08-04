@@ -1,0 +1,29 @@
+# Environment variables (contains API keys - never commit this)
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+*.egg-info/
+
+# Vector database (large, regenerable via ingestion script)
+chroma_db/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+Gospel-Of-Sri-Ramakrishna.pdf
+
+# Source book PDFs (add your own copies locally, not distributed in repo)
+data/*.pdf
+volume-1-Kathamritha.pdf
+volume-2-Kathamritha.pdf
+volume-3-Kathamritha.pdf
+volume-4-Kathamritha.pdf
+volume-5-Kathamritha.pdf
+
